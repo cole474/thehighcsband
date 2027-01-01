@@ -121,11 +121,20 @@ figure{margin:0}
 
 <style>
 #future{background:var(--teal)}.fut{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:center}
-.fut h2+p{margin-top:18px;font-size:19px}.fut video{width:100%;max-width:400px;margin:auto;aspect-ratio:9/16;object-fit:cover;background:#111}
+.fut h2+p{margin-top:18px;font-size:19px}.fut h3{margin-top:36px;font:400 clamp(24px,2.7vw,31px)/1.15 Bevan,serif}.fut h3+p{margin-top:6px}
+.fut video{width:100%;max-width:400px;margin:auto;aspect-ratio:9/16;object-fit:cover;background:#111}
+#future .clips{margin-top:clamp(32px,5vw,56px)}@media(min-width:561px){#future .clips{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:861px){#future .clips{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:700px){.fut{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="future"><div class="in fut"><div><h2>Future High Cs</h2><p>Meet Delly B., Benny B.’s little boy and our biggest fan. Here he is rocking out on his mini guitar in a hair metal wig.</p></div>
-<video controls preload="none" playsinline poster="media/future-high-cs.jpg" src="media/future-high-cs.mp4" aria-label="Delly B. rocking out on his mini guitar in a hair metal wig"></video></div></section>
+<section id="future"><div class="in"><div class="fut"><div><h2>Future High Cs</h2><p>Meet Delly B. and Owie B., Benny B.’s little boys and our two biggest fans.</p>
+<h3>Owie B. sings “Like The Way You Move”</h3><p>His take on one of our originals, March 2024.</p></div>
+<video controls preload="none" playsinline poster="media/owie-b-sings.jpg" src="media/owie-b-sings.mp4" aria-label="Owie B. singing Like The Way You Move"></video></div>
+<div class="clips">
+<figure><video controls preload="none" playsinline poster="media/future-duo.jpg" src="media/future-duo.mp4" aria-label="Delly B. and Owie B. performing together"></video><p><b>Delly B. and Owie B.</b><br>Grunting with passion, November 2023</p></figure>
+<figure><video controls preload="none" playsinline poster="media/future-high-cs.jpg" src="media/future-high-cs.mp4" aria-label="Delly B. rocking out on his mini guitar in a hair metal wig"></video><p><b>Delly B.</b><br>Mini guitar and a hair metal wig, December 2026</p></figure>
+<figure><video controls preload="none" playsinline poster="media/future-treadmill.jpg" src="media/future-treadmill.mp4" aria-label="Delly B. singing and playing guitar on a treadmill"></video><p><b>Delly B.</b><br>Live from the treadmill, August 2026</p></figure>
+<figure><video controls preload="none" playsinline poster="media/future-floor.jpg" src="media/future-floor.mp4" aria-label="Delly B. playing a guitar solo lying on the floor"></video><p><b>Delly B.</b><br>The floor solo, August 2026</p></figure>
+</div></div></section>
 
 <style>
 #setlist{background:var(--slicker);color:var(--ink)}
