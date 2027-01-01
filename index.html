@@ -120,6 +120,14 @@ figure{margin:0}
 <div class="sea"><svg viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="cl1"><rect class="done" width="0" height="200"/></clipPath></defs><path class="w1" fill="#134e52"/><path class="w2" fill="#a5c95a" clip-path="url(#cl1)"/></svg><input class="seek" type="range" min="0" max="191" step="1" value="0" aria-label="Position in Clear, Clear, Clear"></div></section>
 
 <style>
+#future{background:var(--teal)}.fut{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:center}
+.fut h2+p{margin-top:18px;font-size:19px}.fut video{width:100%;max-width:400px;margin:auto;aspect-ratio:9/16;object-fit:cover;background:#111}
+@media(max-width:700px){.fut{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="future"><div class="in fut"><div><h2>Future High Cs</h2><p>Meet Delly B., Benny B.’s little boy and our biggest fan. Here he is rocking out on his mini guitar in a hair metal wig.</p></div>
+<video controls preload="none" playsinline poster="media/future-high-cs.jpg" src="media/future-high-cs.mp4" aria-label="Delly B. rocking out on his mini guitar in a hair metal wig"></video></div></section>
+
+<style>
 #setlist{background:var(--slicker);color:var(--ink)}
 .lists{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(24px,6vw,90px);margin-top:36px}
 .lists ul{list-style:none;margin:12px 0 0;padding:0;font:400 clamp(22px,3vw,32px)/1.45 Marker,cursive}.lists small{font:500 17px Barlow,Arial,sans-serif}
@@ -140,6 +148,13 @@ footer{background:#01050b}footer img{width:min(100%,680px);margin:auto;-webkit-m
 <section id="shirts"><div class="in"><h2>Shirts we’ve made</h2><div class="tees">
 <figure><img src="media/shirt-tour.jpg" loading="lazy" alt="Four people wearing dark shirts with a globe and the words World Tour 2023"><p>World Tour 2023</p></figure>
 <figure><img src="media/shirt-kid.jpg" loading="lazy" alt="White shirt printed with an old childhood photo above the band name"><p>The throwback</p></figure></div></div></section>
+<style>
+#cheers{background:var(--sail);color:var(--ink)}.toast{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:center;margin:0}
+.toast img{width:100%;max-width:440px;margin:auto}.toast p{font-size:21px}.toast p+p{margin-top:14px;font:400 clamp(32px,5vw,54px)/1.1 Bevan,Georgia,serif;text-wrap:balance}
+@media(max-width:700px){.toast{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="cheers"><div class="in"><figure class="toast"><img src="media/benny-cheers.jpg" width="1200" height="1600" loading="lazy" alt="Benny smiling and raising an old fashioned to the camera">
+<figcaption><p>Cheers to everyone exploring and enjoying our music.</p><p>For those about to rock, we salute you.</p></figcaption></figure></div></section>
 </main>
 <footer><img src="media/signal.jpg" width="1024" height="1024" loading="lazy" alt="A searchlight projecting The High Cs onto a night sky"><p>Benny B. and The High Cs. <a href="#top">Back to top</a></p></footer>
 <script>{
